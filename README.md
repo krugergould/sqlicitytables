@@ -23,4 +23,6 @@ mysql -u root -p dummy_tests < sample/module3_activity.sql
 
 `sample/module3_activity.sql` runs the three statements with a `SELECT` after each, so you can watch the table change. It is reconstructed from the dumps and the steps in the Word document.
 
-A landing page for the project is in `docs/index.html`.
+There are no automated tests; the `SELECT` after each step in the sample file is the check.
+
+Landing page: [docs/index.html](docs/index.html), a single static file.
